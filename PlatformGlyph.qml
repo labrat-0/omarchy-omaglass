@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Effects
 import qs.Commons
-
+import qs.Commons as Commons
 // A platform mark, optionally in the 1977 six-stripe Apple colours.
 //
 // The stripes are a gradient masked by the glyph itself rather than artwork:
@@ -12,7 +12,7 @@ Item {
 
   property string glyph: ""
   property real size: 20
-  property color color: Color.foreground
+  property color color: Commons.Color.foreground
   property bool rainbow: false
 
   implicitWidth: size

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.labrat-0.omaglass",
   "name": "OmaGlass",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "mick 'labrat' donahue",
   "license": "MIT",
   "description": "Phone as a live pane on the laptop \u2014 scrcpy over adb for Android, an AirPlay receiver for iPhone.",

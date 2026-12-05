@@ -1,6 +1,6 @@
 import QtQuick
 import qs.Commons
-
+import qs.Commons as Commons
 // The OmaGlass mark: a laptop with a phone standing in front of it, each
 // carrying a vertical "pane" line.
 //
@@ -11,7 +11,7 @@ Item {
   id: root
 
   property real iconSize: Style.font.icon
-  property color color: Color.foreground
+  property color color: Commons.Color.foreground
   // The pane lines are the first thing to become noise when the mark is small.
   property bool showPanes: iconSize >= 18
 

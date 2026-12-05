@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 Panel {
@@ -83,14 +84,14 @@ Panel {
 
   // ───────────────────────────────────────────────────────────── theming
 
-  readonly property color foreground: bar ? bar.foreground : Color.foreground
-  readonly property color urgent: bar ? bar.urgent : Color.urgent
+  readonly property color foreground: bar ? bar.foreground : Commons.Color.foreground
+  readonly property color urgent: bar ? bar.urgent : Commons.Color.urgent
   readonly property color dim: Qt.darker(foreground, 1.55)
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
-  readonly property color hoverFill: bar ? Style.hoverFillFor(bar.foreground, Color.accent) : "transparent"
-  readonly property color selectedFill: bar ? Style.selectedFillFor(bar.foreground, Color.accent) : "transparent"
+  readonly property color hoverFill: bar ? Style.hoverFillFor(bar.foreground, Commons.Color.accent) : "transparent"
+  readonly property color selectedFill: bar ? Style.selectedFillFor(bar.foreground, Commons.Color.accent) : "transparent"
   readonly property color barIconColor: anyMirroring
-    ? Color.accent
+    ? Commons.Color.accent
     : ((androidConnected || receiverRunning) ? barForeground : Qt.darker(barForeground, 1.55))
 
   readonly property string statusText: {
@@ -604,7 +605,7 @@ Panel {
           OmaGlassIcon {
             anchors.horizontalCenter: parent.horizontalCenter
             iconSize: Style.space(34)
-            color: root.anyMirroring ? Color.accent : root.foreground
+            color: root.anyMirroring ? Commons.Color.accent : root.foreground
           }
 
           Item { width: 1; height: Style.space(6) }
@@ -643,13 +644,13 @@ Panel {
               implicitHeight: liveText.implicitHeight + Style.space(4)
               radius: height / 2
               color: "transparent"
-              borderSpec: Border.flat(Color.accent, 1)
+              borderSpec: Border.flat(Commons.Color.accent, 1)
 
               Text {
                 id: liveText
                 anchors.centerIn: parent
                 text: "LIVE"
-                color: Color.accent
+                color: Commons.Color.accent
                 font.family: root.fontFamily
                 font.pixelSize: Style.font.caption
                 font.bold: true
